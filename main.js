@@ -665,7 +665,7 @@ const texturaTotem = new THREE.CanvasTexture(lienzoTotem);
 
 // Cargar imágenes de los logos por defecto
 const imagenLogoTecNM = new Image();
-imagenLogoTecNM.src = 'logos/itsfcp.jpeg';
+imagenLogoTecNM.src = './logos/itsfcp.jpeg';
 
 const imagenLogoISC = new Image();
 imagenLogoISC.src = 'logos/isc.jpeg';
