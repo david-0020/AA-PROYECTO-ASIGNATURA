@@ -668,7 +668,7 @@ const imagenLogoTecNM = new Image();
 imagenLogoTecNM.src = './logos/itsfcp.jpeg';
 
 const imagenLogoISC = new Image();
-imagenLogoISC.src = 'logos/isc.jpeg';
+imagenLogoISC.src = './logos/isc.jpeg';
 
 function dibujarTexturaTotem() {
   contextoTotem.fillStyle = '#091526';
