@@ -1,0 +1,23 @@
+{
+  "name": "aa-proyecto-asignatura",
+  "version": "1.0.0",
+  "description": "Proyecto asignatura",
+  "keywords": [
+    "Proyecto",
+    "asignatura",
+    "graficacion"
+  ],
+  "license": "ISC",
+  "author": "Jesus David Coba Pool",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "three": "^0.187.0",
+    "vite": "^8.4.1"
+  }
+}

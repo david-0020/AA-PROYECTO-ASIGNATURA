@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EVI 3D - Centro de Datos y Ciberseguridad | TecNM FCP</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Import Map para Three.js -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- Contenedor del Canvas 3D -->
+  <div id="canvas-container"></div>
+
+  <!-- Mira central (Crosshair) -->
+  <div id="crosshair"></div>
+
+  <!-- Etiqueta flotante al apuntar a objetos interactivos -->
+  <div id="hover-tooltip" class="hidden">
+    <span id="tooltip-title">Objeto</span>
+    <small id="tooltip-action">Clic para interactuar</small>
+  </div>
+
+  <!-- Barra Superior de Navegación y Estaciones -->
+  <header class="hud-top">
+    <div class="brand-badge">
+      <span class="dot-live"></span>
+      <div>
+        <h1>EVI 3D · Ciberseguridad y Centro de Datos</h1>
+        <p>TecNM Campus Felipe Carrillo Puerto · ISC-3A-2026-2</p>
+      </div>
+    </div>
+
+    <nav class="stations-nav">
+      <button class="nav-btn active" data-target="inicio">Inicio / Tótem</button>
+      <button class="nav-btn" data-target="datacenter">1. Centro de Datos</button>
+      <button class="nav-btn" data-target="monitoreo">2. Monitoreo y Seguridad</button>
+      <button class="nav-btn" data-target="acceso">3. Acceso Seguro</button>
+    </nav>
+
+    
+  </header>
+
+  <!-- Panel Inferior de Controles y Recorrido Guiado -->
+  <footer class="hud-bottom">
+    <div class="controls-card">
+      <div class="control-item">
+        <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> <span>Moverse</span>
+      </div>
+      <div class="control-item">
+        <kbd>Ratón</kbd> <span>Mirar (Arrastrar o Clic en pantalla)</span>
+      </div>
+      <div class="control-item">
+        <kbd>Clic</kbd> <span>Interactuar con objetos</span>
+      </div>
+    </div>
+
+    <div class="tour-controls">
+      <button id="btn-toggle-tour" class="btn-primary">▶ Iniciar Recorrido Guiado</button>
+      <span id="tour-status">Modo: Exploración Libre</span>
+    </div>
+  </footer>
+
+  <!-- Tarjeta Informativa de Estación / Interacción -->
+  <aside id="info-panel" class="info-panel hidden">
+    <button id="btn-close-info" class="close-btn">✕</button>
+    <span id="info-tag" class="info-tag">ESTACIÓN</span>
+    <h2 id="info-title">Título</h2>
+    <p id="info-desc">Descripción detallada del elemento.</p>
+    <ul id="info-specs" class="info-specs"></ul>
+  </aside>
+
+
+  <!-- Script Principal -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
